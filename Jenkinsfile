@@ -3,8 +3,8 @@ pipeline  {
   stages {
     stage('Run Script') {
       steps {
-        sh 'chmod +x ./deploy.sh
-        sh './deploy.sh
+        sh 'chmod +x ./deploy.sh'
+        sh './deploy.sh'
       }
     }
   }
